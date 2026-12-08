@@ -1,0 +1,5 @@
+# Created by sbeck92@gmail.com;
+.venv/
+__pycache__/
+*.pyc
+
